@@ -1,0 +1,168 @@
+body {
+    margin: 0;
+    background: #f5f6fa;
+    font-family: Arial, sans-serif;
+}
+
+/* Layout */
+.layout {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    background: #111827;
+    color: white;
+    padding: 15px;
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    /* 🔥 Enable Scrolling */
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Optional: Better scrollbar styling */
+.sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #374151;
+    border-radius: 4px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: #4b5563;
+}
+
+.sidebar .brand {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar .brand img {
+    width: 80px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    color: #cdd3df;
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+    border-radius: 5px;
+}
+
+.sidebar ul li.active a,
+.sidebar ul li a:hover {
+    background: #2563eb;
+    color: white;
+}
+
+/* Topbar */
+.main {
+    margin-left: 200px;
+    width: calc(100% - 240px);
+}
+
+.topbar {
+    background: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.topbar .user {
+    display: flex;
+    align-items: center;
+}
+
+.topbar .avatar {
+    font-size: 30px;
+    margin-right: 10px;
+}
+
+/* Page Header */
+
+.page-header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;   /* 🔥 Moves dropdown to the right */
+    align-items: center;               /* Centers items vertically */
+}
+
+.page-header h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.page-header p {
+    margin: 5px 0 0;
+    color: #555;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card .icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.card h4 {
+    margin: 5px 0;
+    color: #444;
+}
+
+.card p {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+}
+
+.filters select {
+    background: #2563eb;               /* 🔥 Blue background */
+    color: white;                      /* White text */
+    padding: 10px 14px;
+    font-size: 15px;
+    border: none;                      /* No border */
+    border-radius: 5px;
+    outline: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.filters select:hover {
+    background: #1d4ed8;               /* Slightly darker blue on hover */
+}
